@@ -38,6 +38,12 @@ Then Navigate to Subscriptions page if you have Subscribed properly then you wil
 
 ![ec2-stop8](https://user-images.githubusercontent.com/29688323/92256328-3744b480-eef1-11ea-8d3c-c18ce98c2ef9.PNG)
 
-3. 
+3. Create IAM policy and IAM role
+
+Navigate to IAM --> click on policies --> click on create policy 
+
+![ec2-stop9](https://user-images.githubusercontent.com/29688323/92260216-301fa580-eef5-11ea-8343-9dc7849260ce.PNG)
+
+Select SNS and CloudWatch Logs full access, Review policy, give meaningful name and click on create policy 
 
  

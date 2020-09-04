@@ -46,4 +46,6 @@ Navigate to IAM --> click on policies --> click on create policy
 
 Select SNS and CloudWatch Logs full access, Review policy, give meaningful name and click on create policy 
 
+![ec2-stop11](https://user-images.githubusercontent.com/29688323/92261017-6a3d7700-eef6-11ea-8161-81e4b5f9d4e0.PNG)
+
  

@@ -38,4 +38,6 @@ Then Navigate to Subscriptions page if you have Subscribed properly then you wil
 
 ![ec2-stop8](https://user-images.githubusercontent.com/29688323/92256328-3744b480-eef1-11ea-8d3c-c18ce98c2ef9.PNG)
 
+3. 
+
  

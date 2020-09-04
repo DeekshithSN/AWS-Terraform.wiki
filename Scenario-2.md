@@ -22,5 +22,20 @@ Scroll down and click on create subscription
 
 ![ec2-stop4](https://user-images.githubusercontent.com/29688323/92254238-39594400-eeee-11ea-9774-d0880621f3d7.PNG)
 
+Select Protocol as Email, enter proper email id and click on Create Subscription 
+
+![ec2-stop5](https://user-images.githubusercontent.com/29688323/92254890-314dd400-eeef-11ea-90e5-5cc52819e576.PNG)
+
+After creating Subscription, from AWS you will receive a notification to confirm subscription as shown in below picture ( That's the reason double check the entered mail id while creating subscription is correct)
+
+![ec2-stop6](https://user-images.githubusercontent.com/29688323/92255649-424b1500-eef0-11ea-84be-501c2747222b.PNG)
+
+Once you click on Confirm Subscription, you will redirected to Subscription Confirmed! window as shown below 
+
+![ec2-stop7](https://user-images.githubusercontent.com/29688323/92256126-ef259200-eef0-11ea-81a1-8c0cf77fe2f3.PNG)
+
+Then Navigate to Subscriptions page if you have Subscribed properly then you will see status as Confirmed as shown below 
+
+![ec2-stop8](https://user-images.githubusercontent.com/29688323/92256328-3744b480-eef1-11ea-8d3c-c18ce98c2ef9.PNG)
 
  

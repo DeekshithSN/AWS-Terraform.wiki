@@ -1,0 +1,1 @@
+## Inserting filename, file etag and uploader's ip address to dynamo db on to uploading to s3 bucket.

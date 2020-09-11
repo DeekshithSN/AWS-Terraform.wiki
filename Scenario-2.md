@@ -70,12 +70,14 @@ once your done you will be able to see trigger in your lamda function page as sh
 
 In function code window copy paste below python code and change the sns topic ARN
 
-```import boto3
+```
+   import boto3
    client = boto3.client('sns')
    def lambda_handler(event, context):
      topic_arn = 'Give_sns_topic_arn'
      message = 'your server is down'
-     client.publish(TopicArn=topic_arn,Message=message)
+     client.publish(TopicArn=topic_arn,Message=message) 
+```
 
 5. once all these are done change the instance state to stop, you should be getting a mail notification ( find below image for reference 
 

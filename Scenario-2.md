@@ -39,7 +39,7 @@ Then Navigate to Subscriptions page if you have Subscribed properly then you wil
 ![ec2-stop8](https://user-images.githubusercontent.com/29688323/92256328-3744b480-eef1-11ea-8d3c-c18ce98c2ef9.PNG)
 
 3. Create IAM policy and IAM role
-
+ in 
 Navigate to IAM --> click on policies --> click on create policy 
 
 ![ec2-stop9](https://user-images.githubusercontent.com/29688323/92260216-301fa580-eef5-11ea-8343-9dc7849260ce.PNG)
@@ -48,4 +48,36 @@ Select SNS and CloudWatch Logs full access, Review policy, give meaningful name 
 
 ![ec2-stop11](https://user-images.githubusercontent.com/29688323/92261017-6a3d7700-eef6-11ea-8161-81e4b5f9d4e0.PNG)
 
+
+4. create lamda function, navigate to lamda function --> click on create function
+
+give a name for lamda function, select runtime ( in my case its python 3.8 ) and in permissions select use an existing role in drop-down select role you have created in previous step. After that click on create function.
+
+![ec2-stop12](https://user-images.githubusercontent.com/29688323/92892640-8da47c80-f436-11ea-9b72-bd6bc59db38e.PNG)
+
+once done you will be able to below window
+
+![ec2-stop13](https://user-images.githubusercontent.com/29688323/92895160-e07f3380-f438-11ea-97aa-6bc1870767e4.PNG)
+
+click on add trigger, select the options shown in below pics ( give the instance id of you ec2 )
+
+![ec2-stop14](https://user-images.githubusercontent.com/29688323/92896633-2be61180-f43a-11ea-8fab-ceba850d2fce.PNG)
+![ec2-stop15](https://user-images.githubusercontent.com/29688323/92896644-2e486b80-f43a-11ea-83c7-1826fa9ac083.PNG)
+
+once your done you will be able to see trigger in your lamda function page as shown below 
+
+![ec2-stop16](https://user-images.githubusercontent.com/29688323/92897067-854e4080-f43a-11ea-93a8-9e76c5dc8193.PNG)
+
+In function code window copy paste below python code and change the sns topic ARN
+
+```import boto3
+   client = boto3.client('sns')
+   def lambda_handler(event, context):
+     topic_arn = 'Give_sns_topic_arn'
+     message = 'your server is down'
+     client.publish(TopicArn=topic_arn,Message=message)
+
+5. once all these are done change the instance state to stop, you should be getting a mail notification ( find below image for reference 
+
+![ec2-stop17](https://user-images.githubusercontent.com/29688323/92899653-a0ba4b00-f43c-11ea-8ddb-9a8f9452c973.PNG)
  

@@ -75,7 +75,7 @@ import boto3
 client = boto3.client('sns')
 
 def lambda_handler(event, context):
-    topic_arn = 'arn:aws:sns:us-east-1:213535001868:ec2-alerts'
+    topic_arn = 'arn_of_sns'
     message = 'your server is down'
     client.publish(TopicArn=topic_arn,Message=message) 
 ```

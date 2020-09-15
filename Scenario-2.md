@@ -71,13 +71,36 @@ once your done you will be able to see trigger in your lamda function page as sh
 In function code window copy paste below python code and change the sns topic ARN
 
 ```
+Note: when event is triggered below is the json you will get 
+
+{
+   "version": "0",
+   "id": "13b88e40--6d38-cfcb-",
+   "detail-type": "EC2 Instance State-change Notification",
+   "source": "aws.ec2",
+   "account": "acc",
+   "time": "2020-09-15T04:34:17Z",
+   "region": "us-east-1",
+   "resources": [
+      "arn:aws:ec2:us-east-1:acc:instance/i-0c6689dce70d4c386"
+   ],
+   "detail": {
+      "instance-id": "i-0c6689dce70d4c386",
+      "state": "stopped"
+   }
+}
+
+```
+
+```
 import boto3
 client = boto3.client('sns')
 
 def lambda_handler(event, context):
-    topic_arn = 'arn_of_sns'
-    message = 'your server is down'
-    client.publish(TopicArn=topic_arn,Message=message) 
+    Instance_id = event['detail']['instance-id']
+    topic_arn = 'arn_of_sns_alerts'
+    message = 'your server ' + Instance_id + 'is down'
+    client.publish(TopicArn=topic_arn,Message=message)
 ```
 
 5. once all these are done change the instance state to stop, you should be getting a mail notification ( find below image for reference 
